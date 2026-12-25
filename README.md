@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/cover.png" alt="Companion-Core — 明天醒来，依然记得你。" width="100%" />
+</p>
+
 # Companion Core 桌面客户端发布仓
 
 本仓库仅用于分发 **Companion Core 官方独立桌面客户端** 的正式安装包、校验清单与说明文档，**不包含闭源客户端源码**。
