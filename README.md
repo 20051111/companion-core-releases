@@ -7,7 +7,7 @@
 本仓库仅用于分发 **Companion Core 官方独立桌面客户端** 的正式安装包、校验清单与说明文档，**不包含闭源客户端源码**。
 
 - 底层记忆引擎（AGPL-3.0 开源）：[20051111/companion-core](https://github.com/20051111/companion-core)
-- 许可证与授权说明：[`EULA.md`](./EULA.md) · [`NOTICE-CORE.md`](./NOTICE-CORE.md)
+- 许可证与授权说明：[`EULA.md`](./EULA.md)（[English](./EULA.en.md)） · [`NOTICE-CORE.md`](./NOTICE-CORE.md)
 - 更新记录：[`CHANGELOG.md`](./CHANGELOG.md)
 
 ## 下载与安装（Windows x64）
